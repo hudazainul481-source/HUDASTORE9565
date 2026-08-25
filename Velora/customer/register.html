@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Registrasi customer VELORA">
+    <title>Daftar — VELORA</title>
+    <link rel="stylesheet" href="css/customer.css">
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-card">
+        <div class="brand">
+          <div class="brand-logo" data-business-logo><span>V</span></div>
+          <strong data-business-name>VELORA</strong>
+        </div>
+        <h1>Buat akun</h1>
+        <p>Daftar untuk mulai menggunakan layanan.</p>
+        <form id="customer-register-form">
+          <div class="form-group"><label for="name">Nama</label><input class="input" id="name" name="name" required autocomplete="name"></div>
+          <div class="form-group"><label for="phone">Nomor HP</label><input class="input" id="phone" name="phone" type="tel" required autocomplete="tel"></div>
+          <div class="form-group"><label for="email">Email</label><input class="input" id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="form-group"><label for="password">Password</label><input class="input" id="password" name="password" type="password" minlength="6" required autocomplete="new-password"></div>
+          <div class="form-group"><label for="confirm-password">Konfirmasi password</label><input class="input" id="confirm-password" name="confirmPassword" type="password" minlength="6" required autocomplete="new-password"></div>
+          <p id="auth-error" class="error-message" role="alert"></p>
+          <button class="btn btn-primary btn-block" type="submit">Daftar</button>
+        </form>
+        <div class="auth-links"><span></span><a href="login.html">Sudah punya akun?</a></div>
+      </section>
+    </main>
+    <script src="../shared/js/core.js"></script>
+    <script src="../shared/utils/validation.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/theme.js"></script>
+  </body>
+</html>

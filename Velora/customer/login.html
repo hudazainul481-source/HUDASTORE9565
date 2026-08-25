@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login customer VELORA">
+    <title>Login — VELORA</title>
+    <link rel="stylesheet" href="css/customer.css">
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-card">
+        <div class="brand">
+          <div class="brand-logo" data-business-logo><span>V</span></div>
+          <strong data-business-name>VELORA</strong>
+        </div>
+        <h1>Masuk</h1>
+        <p>Akses layanan dan pantau pesanan Anda.</p>
+        <form id="customer-login-form">
+          <div class="form-group"><label for="email">Email</label><input class="input" id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="form-group"><label for="password">Password</label><input class="input" id="password" name="password" type="password" required autocomplete="current-password"></div>
+          <p id="auth-error" class="error-message" role="alert"></p>
+          <button class="btn btn-primary btn-block" type="submit">Masuk</button>
+        </form>
+        <div class="auth-links"><button type="button" id="forgot-password">Lupa password?</button><a href="register.html">Daftar akun</a></div>
+        <div class="login-hint">Demo: <strong>customer@velora.app</strong> / <strong>customer123</strong></div>
+      </section>
+    </main>
+    <script src="../shared/js/core.js"></script>
+    <script src="../shared/utils/validation.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/theme.js"></script>
+  </body>
+</html>
